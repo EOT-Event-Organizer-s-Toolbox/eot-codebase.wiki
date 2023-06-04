@@ -1,0 +1,8 @@
+- To auto-format on save in Visual Studio Code
+  - Install [Prettier extension](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode).
+  - Open settings (ctrl+,).
+    - Find "Editor: Default Formatter". Select "Prettier - Code Formatter".
+    - Find "Editor: Format On Save". Enable the option.
+- To auto-format on save in WebStorm
+  - Install [Prettier plugin](https://plugins.jetbrains.com/plugin/10456-prettier).
+  - Tick the "Run on save for files" option in Preferences/Settings | Languages & Frameworks | Javascript | Prettier.
